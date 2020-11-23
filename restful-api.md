@@ -24,4 +24,10 @@ Through authentication, user prove his identity. Password is used.
 |POST|/doc/request_specialization|Admin sends a request to the system for documents belonging to a particular area of specialization|{"specialization_name":"Engineering"}|{"type":"request_specialization","success":true,"payload":{"title":"julius caesar","author":"William Shakespeare"...}}|
 |POST|/doc/disable|Admin sends a request to disable a publication from view|{"id":1,"status":"disable"}|{"type":"disable","success":true}|
 
+### Document review
+
+|Method|Path|Description|Sample Request|Sample Response|
+|--- |--- |--- |--- |--- |
+|GET|/review/get_review|User after accessing a publication is prompted by the system for a review|{"id":1,"publication_title":"julius caesar","description":"It is hard to imagine a world without Shakespeare...."}|{"type":"get_review","success":true}|
+|POST|/review/send_review|User sends a star rating of the publication|{"id":1,"rating":5}|{"type":"send_review","success":true}|
 
