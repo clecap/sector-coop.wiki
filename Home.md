@@ -10,4 +10,7 @@ Table of Contents
 2.  [System Architecture](https://github.com/clecap/sector-coop/wiki/system-architecture)
 3.  [System Block Diagram](https://github.com/clecap/sector-coop/wiki/system-block-diagram)
 4.  [Entity Relationship Diagram](https://github.com/clecap/sector-coop/wiki/entity-relationship-diagram)
-5.  [Restful API](https://github.com/clecap/sector-coop/wiki/restful-api)
+5.  [Sequence Diagram](https://github.com/clecap/sector-coop/wiki/sequence-diagram)
+6.  [Restful API](https://github.com/clecap/sector-coop/wiki/restful-api)
+
+
