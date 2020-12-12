@@ -1,4 +1,5 @@
 **documentation**
+* [table of content](https://github.com/clecap/sector-coop/wiki/table-of-content)
 * [getting started](https://github.com/clecap/sector-coop/wiki/getting-started)
 * [system architecture](https://github.com/clecap/sector-coop/wiki/system-architecture)
 * [system flow diagram](https://github.com/clecap/sector-coop/wiki/system-flow-diagram)
