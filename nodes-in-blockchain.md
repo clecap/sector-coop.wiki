@@ -16,7 +16,7 @@ A full node stores all information held on a blockchain and acts as a core serve
 ![full node](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/full%20node.png) <br>
 Figure 1: Example of Full Nodes on a Decentralised Blockchain
 
-**Functions of a full node**
+**Functions of a full node** <br>
 a. Validation of signatures in each block transaction: once a new block is being added to a blockchain, a full node inspects each digital signature to authenticate the transaction. A digital signature is usually the private key the sender of a transaction uses to sign each transaction.
 
 b. Key decision enforcer of consensus rules: full nodes have the authority and decision making influence to reject new transactions or blocks. This includes if other nodes on the network have validated the incoming node. Reasons for rejecting newly formed transactions could include incorrectly formatted blocks or a duplication of a transaction (potentially fraudulent transactions).
