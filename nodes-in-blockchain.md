@@ -26,3 +26,8 @@ Light nodes don't hold a complete history of the blockchain instead they hold a 
 ![light node ](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/light%20node.png) 
 
 Figure 2: A Network of Full Nodes Linked With Light Nodes
+
+**3. Mining Nodes**
+Mining nodes are nodes that create blocks to add to the blockchain. the role of the mining nodes is to complete an action such as finding a unique identifying number that satisfies the current network difficulty.
+![minig node ](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/mining%20node.png) <br>
+Figure 3: Full, Light, and Mining Nodes illustrated on a Blockchain
