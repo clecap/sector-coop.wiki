@@ -33,8 +33,9 @@ Table of Contents
     4.2  [Document upload](https://github.com/clecap/sector-coop/wiki/document-upload)<br>
     4.3  [Document review](https://github.com/clecap/sector-coop/wiki/document-review)<br>
     4.4  [Document search](https://github.com/clecap/sector-coop/wiki/document-search)
+    4.5  [Cross Browser Compatibility](https://github.com/clecap/sector-coop/wiki/browser-compactibility)
 
-5.  **Conclusion** <br>
+5.  [Conclusion](https://github.com/clecap/sector-coop/wiki/Conclusion)<br>
 6.  [Code Documentation](https://github.com/clecap/sector-coop/wiki/basic-code)<br>
 7.  [Glossary/Terminology](https://github.com/clecap/sector-coop/wiki/glossary-terminology)<br>
     [Reference](https://github.com/clecap/sector-coop/wiki/reference)
