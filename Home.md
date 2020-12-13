@@ -12,8 +12,8 @@ Table of Contents
     2.1.1 [How does Blockchain work](https://github.com/clecap/sector-coop/wiki/how-blockchain-works)<br>
     2.2 [What are Nodes](https://github.com/clecap/sector-coop/wiki/nodes-in-blockchain)<br>
     2.3 [Blind signature](https://github.com/clecap/sector-coop/wiki/blind-signature)<br>
-    2.3.1 [RSA Blinding](https://github.com/clecap/sector-coop/wiki/rsa-blinding)<br>
-    2.3.2 [DSA Blinding](https://github.com/clecap/sector-coop/wiki/dsa-blinding)<br>
+    2.3.1 [Blind RSA signatures](https://github.com/clecap/sector-coop/wiki/rsa-blinding)<br>
+    2.3.2 [Blind DSA signatures](https://github.com/clecap/sector-coop/wiki/dsa-blinding)<br>
     2.3.3 [Timing Attack](https://github.com/clecap/sector-coop/wiki/timing-attack)<br>
     2.4 [Public-Private-Key Encryption](https://github.com/clecap/sector-coop/wiki/public-private-key-encryption)<br>
     2.5 [Smart Contract](https://github.com/clecap/sector-coop/wiki/smart-contract)<br>
