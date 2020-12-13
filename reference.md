@@ -7,3 +7,5 @@
 3. Iansiti M, Lakhani KR. The Truth About Blockchain. Harvard Business Review. 2017. [cited 2018 09 November]; January-February 2017: 
    [Available from https://hbr.org/2017/01/the-truth-about-blockchain.]
 4. https://www.seba.swiss/research/Classification-and-importance-of-nodes-in-a-blockchain-network
+5. Chaum, David (1983). "Blind signatures for untraceable payments". Advances in Cryptology Proceedings of Crypto. 82 (3): 199–203
+   [http://www.hit.bme.hu/~buttyan/courses/BMEVIHIM219/2009/Chaum.BlindSigForPayment.1982.PDF]
