@@ -23,5 +23,6 @@ b. Key decision enforcer of consensus rules: full nodes have the authority and d
 
 **2. Light nodes**
 Light nodes don't hold a complete history of the blockchain instead they hold a block header that seeks to support and query the validity of the previous transaction. The block header is a detailed summary of a specific block and includes information relating to a particular previous block it is connected to. Information stored in the block header includes the timestamp of the block and a unique identifying number. 
-![light node ](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/light%20node.png) <br>
+![light node ](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/light%20node.png) 
+
 Figure 2: A Network of Full Nodes Linked With Light Nodes
