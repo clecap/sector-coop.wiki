@@ -6,3 +6,4 @@
    ledgers_a36159.html#:~:text=Blockchain%20is%20a%20type%20of,peer%20(P2P)%20business%20network.
 3. Iansiti M, Lakhani KR. The Truth About Blockchain. Harvard Business Review. 2017. [cited 2018 09 November]; January-February 2017: 
    [Available from https://hbr.org/2017/01/the-truth-about-blockchain.]
+4. https://www.seba.swiss/research/Classification-and-importance-of-nodes-in-a-blockchain-network
