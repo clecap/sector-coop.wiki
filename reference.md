@@ -10,3 +10,4 @@
 5. Chaum, David (1983). "Blind signatures for untraceable payments". Advances in Cryptology Proceedings of Crypto. 82 (3): 199–203
    [http://www.hit.bme.hu/~buttyan/courses/BMEVIHIM219/2009/Chaum.BlindSigForPayment.1982.PDF]
 6. D.Chaum, Blind signatures for untraceable payments. Advances in Cryptology, Crypto’82, pp.199-203, 1982
+7. Jan L. Camenisch, Jean-Marc Piveteau, Markus A. Stadler. "Blind Signatures Based on the Discrete Logarithm Problem*" [https://link.springer.com/content/pdf/10.1007%2FBFb0053458.pdf]
