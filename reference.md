@@ -9,3 +9,4 @@
 4. https://www.seba.swiss/research/Classification-and-importance-of-nodes-in-a-blockchain-network
 5. Chaum, David (1983). "Blind signatures for untraceable payments". Advances in Cryptology Proceedings of Crypto. 82 (3): 199–203
    [http://www.hit.bme.hu/~buttyan/courses/BMEVIHIM219/2009/Chaum.BlindSigForPayment.1982.PDF]
+6. D.Chaum, Blind signatures for untraceable payments. Advances in Cryptology, Crypto’82, pp.199-203, 1982
