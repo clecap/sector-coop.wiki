@@ -5,10 +5,10 @@ Table of Contents
 -----------------
 ### 
 1.  **Introduction**<br>
-    1.1 [motivation and goal](https://github.com/clecap/sector-coop/wiki/motivation-n-goal)
+    1.1 [Motivation and Goal](https://github.com/clecap/sector-coop/wiki/motivation-n-goal)
 
 2.  **Basic theory**<br>
-    2.1 [What is Blockchain](https://github.com/clecap/sector-coop/wiki/blockchain)<br>
+    2.1 [What is a Blockchain](https://github.com/clecap/sector-coop/wiki/blockchain)<br>
     2.1.1 [How does Blockchain work](https://github.com/clecap/sector-coop/wiki/how-blockchain-works)<br>
     2.2 [What are Nodes](https://github.com/clecap/sector-coop/wiki/nodes-in-blockchain)<br>
     2.3 [Blind signature](https://github.com/clecap/sector-coop/wiki/blind-signature)<br>
