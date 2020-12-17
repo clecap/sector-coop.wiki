@@ -1,5 +1,5 @@
 ### References
-1.  Z. Zheng et al., “An Overview of Blockchain Technology: Architecture, Consensus, and Future Trends,”
+[[1]](https://github.com/clecap/sector-coop/wiki/reference/1).  Z. Zheng et al., “An Overview of Blockchain Technology: Architecture, Consensus, and Future Trends,”
     Proc. 6th IEEE Int’l Congress Big Data (BigData Congress 17), 2017, pp. 557-564.
 2. S. Brakeville et al., "Blockchain basics: Introduction to business ledgers",
    https://www.finyear.com/Blockchain-basics-Introduction-to-business- 
