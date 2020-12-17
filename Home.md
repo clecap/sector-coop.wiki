@@ -17,7 +17,7 @@ Table of Contents
     2.3.3 [Timing Attack on RSA](https://github.com/clecap/sector-coop/wiki/timing-attack)<br>
     2.4 [Public-Key Encryption](https://github.com/clecap/sector-coop/wiki/public-private-key-encryption)<br>
     2.5 [Smart Contract](https://github.com/clecap/sector-coop/wiki/smart-contract)<br>
-    2.6 [proof of work](https://github.com/clecap/sector-coop/wiki/proof-of-work)
+    2.6 [Proof of work](https://github.com/clecap/sector-coop/wiki/proof-of-work)
 
 3.  **Implementation**<br>
     3.1  [System Architecture](https://github.com/clecap/sector-coop/wiki/system-architecture)<br>
