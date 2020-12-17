@@ -1,14 +1,23 @@
 ### References
-[[1]](https://github.com/clecap/sector-coop/wiki/reference/1).  Z. Zheng et al., “An Overview of Blockchain Technology: Architecture, Consensus, and Future Trends,”
-    Proc. 6th IEEE Int’l Congress Big Data (BigData Congress 17), 2017, pp. 557-564.
-2. S. Brakeville et al., "Blockchain basics: Introduction to business ledgers",
-   https://www.finyear.com/Blockchain-basics-Introduction-to-business- 
-   ledgers_a36159.html#:~:text=Blockchain%20is%20a%20type%20of,peer%20(P2P)%20business%20network.
-3. Iansiti M, Lakhani KR. The Truth About Blockchain. Harvard Business Review. 2017. [cited 2018 09 November]; January-February 2017: 
-   [Available from https://hbr.org/2017/01/the-truth-about-blockchain.]
-4. https://www.seba.swiss/research/Classification-and-importance-of-nodes-in-a-blockchain-network
-5. Chaum, David (1983). "Blind signatures for untraceable payments". Advances in Cryptology Proceedings of Crypto. 82 (3): 199–203
-   [http://www.hit.bme.hu/~buttyan/courses/BMEVIHIM219/2009/Chaum.BlindSigForPayment.1982.PDF]
-6. D.Chaum, Blind signatures for untraceable payments. Advances in Cryptology, Crypto’82, pp.199-203, 1982
-7. Jan L. Camenisch, Jean-Marc Piveteau, Markus A. Stadler. "Blind Signatures Based on the Discrete Logarithm Problem*" [https://link.springer.com/content/pdf/10.1007%2FBFb0053458.pdf]
+[[1]](https://github.com/clecap/sector-coop/wiki/reference/1).  Z. Zheng et al., “An Overview of Blockchain Technology: Architecture, Consensus, and 
+    Future Trends,” Proc. 6th IEEE Int’l Congress Big Data (BigData Congress 17), 2017, pp. 557-564.
+
+[[2]](https://github.com/clecap/sector-coop/wiki/reference/2). S. Brakeville et al., "Blockchain basics: Introduction to business ledgers",
+   [https://www.finyear.com/Blockchain-basics-Introduction-to-business- 
+   ledgers_a36159.html#:~:text=Blockchain%20is%20a%20type%20of,peer%20(P2P)%20business%20network].
+
+[[3]](https://github.com/clecap/sector-coop/wiki/reference/3). Iansiti M, Lakhani KR. The Truth About Blockchain. Harvard Business Review. 2017. [cited 
+  2018 09 November]; January-February 2017:[Available from https://hbr.org/2017/01/the-truth-about-blockchain.]
+
+[[4]](https://github.com/clecap/sector-coop/wiki/reference/4). [https://www.seba.swiss/research/Classification-and-importance-of-nodes-in-a-blockchain- 
+   network]
+
+[[5]](https://github.com/clecap/sector-coop/wiki/reference/5). Chaum, David (1983). "Blind signatures for untraceable payments". Advances in Cryptology 
+   Proceedings of Crypto. 82 (3): 199–203[http://www.hit.bme.hu/~buttyan/courses/BMEVIHIM219/2009/Chaum.BlindSigForPayment.1982.PDF]
+
+[[6]](https://github.com/clecap/sector-coop/wiki/reference/6). D.Chaum, Blind signatures for untraceable payments. Advances in Cryptology, Crypto’82, 
+   pp.199-203, 1982
+
+[[7]](https://github.com/clecap/sector-coop/wiki/reference/7). Jan L. Camenisch, Jean-Marc Piveteau, Markus A. Stadler. "Blind Signatures Based on the 
+   Discrete Logarithm Problem*" [https://link.springer.com/content/pdf/10.1007%2FBFb0053458.pdf]
 
