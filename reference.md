@@ -21,3 +21,5 @@
 [[7]](https://github.com/clecap/sector-coop/wiki/reference/7). Jan L. Camenisch, Jean-Marc Piveteau, Markus A. Stadler. "Blind Signatures Based on the 
    Discrete Logarithm Problem*" [https://link.springer.com/content/pdf/10.1007%2FBFb0053458.pdf]
 
+[[8]](https://github.com/clecap/sector-coop/wiki/reference/8).[https://shecancode.io/blog/an-introduction-to-blockchain-distributed-ledgers]
+
