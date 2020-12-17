@@ -1,4 +1,5 @@
 **How a Blockchain Works**
+
 According to Harvard Business Review [[8,3]](https://github.com/clecap/sector-coop/wiki/reference/#3), Ianasiti and Lakhani explain how blockchain technology works in practical terms.
 Here are five basic principles underlying the technology:
 
