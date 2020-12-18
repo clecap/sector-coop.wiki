@@ -24,7 +24,7 @@ Once a transaction is entered in the database and the accounts are updated, the 
 The digital nature of the ledger means that blockchain transactions can be tied to computational logic and in essence programmed. So users can set up algorithms and rules that automatically trigger transactions between nodes.
 
 
-Blockchain network processing works as follows:[[3]](https://github.com/clecap/sector-coop/wiki/reference/#3)
+Blockchain network processing works as follows:[[2]](https://github.com/clecap/sector-coop/wiki/reference/#2)
 
 1. New transactions enter into the network in an unconfirmed manner and are broadcast to all nodes.
 2. Each processing node independently assembles the transactions into a block.
