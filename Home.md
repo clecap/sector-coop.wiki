@@ -10,7 +10,7 @@ Table of Contents
 2.  **Basic theory**<br>
     2.1 [What is a Blockchain](https://github.com/clecap/sector-coop/wiki/blockchain)<br>
     2.1.1 [How does a Blockchain work](https://github.com/clecap/sector-coop/wiki/how-blockchain-works)<br>
-    2.2 [What are Nodes](https://github.com/clecap/sector-coop/wiki/nodes-in-blockchain)<br>
+    2.2 [What are Nodes](https://github.com/clecap/sector-coop/wiki/Nodes-in-a-Blockchain)<br>
     2.3 [Blind signature](https://github.com/clecap/sector-coop/wiki/blind-signature)<br>
     2.3.1 [Blind RSA signatures](https://github.com/clecap/sector-coop/wiki/rsa-blinding)<br>
     2.3.2 [Blind DSA signatures](https://github.com/clecap/sector-coop/wiki/dsa-blinding)<br>
