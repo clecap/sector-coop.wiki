@@ -1,6 +1,6 @@
 **What is a BlockChain?**
 1. Technical Perspective<br>
-A Blockchain is a set of protocols and encryption for securely storing data on a distributed network.
+A Blockchain is a set of protocols and cryptographic techniques for securely storing data on a distributed network.
 A Blockchain serves as an immutable ledger that allows transactions to take place in a decentralized manner.
 A Blockchain is a distributed database solution that maintains a continuously growing list of data records that are confirmed by the nodes participating in it. The data is recorded in a public ledger, including information of every transaction ever completed. A Blockchain is a decentralized solution that does not require any third-party organization in the middle. The information about every transaction ever completed in Blockchain is shared and available to all nodes. This attribute makes the system more transparent than centralized transactions involving a third party [[1]](https://github.com/clecap/sector-coop/wiki/reference/1).
 
