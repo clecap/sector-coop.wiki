@@ -3,8 +3,7 @@
     Future Trends,” Proc. 6th IEEE Int’l Congress Big Data (BigData Congress 17), 2017, pp. 557-564.
 
 [[2]](https://github.com/clecap/sector-coop/wiki/reference/2). S. Brakeville et al., "Blockchain basics: Introduction to business ledgers",
-   [https://www.finyear.com/Blockchain-basics-Introduction-to-business- 
-   ledgers_a36159.html#:~:text=Blockchain%20is%20a%20type%20of,peer%20(P2P)%20business%20network].
+   [https://www.finyear.com/Blockchain-basics-Introduction-to-business-ledgers_a36159.html].
 
 [[3]](https://github.com/clecap/sector-coop/wiki/reference/#3). Iansiti M, Lakhani KR. The Truth About Blockchain. Harvard Business Review. 2017. [cited 
   2018 09 November]; January-February 2017:[Available from https://hbr.org/2017/01/the-truth-about-blockchain.]
