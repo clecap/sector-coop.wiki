@@ -37,8 +37,3 @@ Through authentication, the user proves his identity. Password is used.
 |--- |--- |--- |--- |--- |
 |GET|/user/get-users|get all users of the system with their roles|{"id":1,"name":"julius caesar","email":"me@me.com","role":"Admin"}|{"type":"get-users","success":true}|
 |POST|/user/disable|admin disables a user from having access|{"id":1,"status":false}|{"type":"disable","success":true}|
-
-### Query Request
-
-|Method|Path|Description|Sample Request|Sample Response|
-|--- |--- |--- |--- |--- |
