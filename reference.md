@@ -14,8 +14,9 @@
 [[5]](https://github.com/clecap/sector-coop/wiki/reference/5). Chaum, David (1983). "Blind signatures for untraceable payments". Advances in Cryptology 
    Proceedings of Crypto. 82 (3): 199–203[http://www.hit.bme.hu/~buttyan/courses/BMEVIHIM219/2009/Chaum.BlindSigForPayment.1982.PDF]
 
-[[6]](https://github.com/clecap/sector-coop/wiki/reference/6). D.Chaum, Blind signatures for untraceable payments. Advances in Cryptology, Crypto’82, 
-   pp.199-203, 1982
+[[6]](https://github.com/clecap/sector-coop/wiki/reference/6). S. EZZIRI AND O. KHADIR, A BLIND SIGNATURE BASED ON THE DLP AND RSA
+CRYPTOSYSTEM
+[https://www.researchgate.net/profile/Omar_Khadir/publication/329700906_A_BLIND_SIGNATURE_BASED_ON_THE_DLP_AND_RSA_CRYPTOSYSTEM/links/5c16451f92851c39ebf0f159/A-BLIND-SIGNATURE-BASED-ON-THE-DLP-AND-RSA-CRYPTOSYSTEM.pdf]
 
 [[7]](https://github.com/clecap/sector-coop/wiki/reference/7). Jan L. Camenisch, Jean-Marc Piveteau, Markus A. Stadler. "Blind Signatures Based on the 
    Discrete Logarithm Problem*" [https://link.springer.com/content/pdf/10.1007%2FBFb0053458.pdf]
