@@ -11,5 +11,5 @@ The pair (r, s) is the signature of the message m. To check its validity, the re
 
 where m^-1 denotes the inverse of m modulo q, and verifies that the following equality holds: <br>
 
-           r = T (modq). 
+           r = T (mod q). 
 
