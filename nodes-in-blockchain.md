@@ -21,13 +21,13 @@ a. Validation of signatures in each block transaction: once a new block is being
 
 b. Key decision enforcer of consensus rules: full nodes have the authority and decision making influence to reject new transactions or blocks. This includes if other nodes on the network have validated the incoming node. Reasons for rejecting newly formed transactions could include incorrectly formatted blocks or a duplication of a transaction (potentially fraudulent transactions).
 
-**2. Light nodes**
+**2. Light nodes**<br>
 Light nodes don't hold a complete history of the blockchain instead they hold a block header that seeks to support and query the validity of the previous transaction. The block header is a detailed summary of a specific block and includes information relating to a particular previous block it is connected to. Information stored in the block header includes the timestamp of the block and a unique identifying number. 
 ![light node ](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/light%20node.png) 
 
 Figure 2: A Network of Full Nodes Linked With Light Nodes
 
-**3. Mining Nodes**
+**3. Mining Nodes**<br>
 Mining nodes are nodes that create blocks to add to the blockchain. the role of the mining nodes is to complete an action such as finding a unique identifying number that satisfies the current network difficulty.
 ![minig node ](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/mining%20node.png) <br>
 Figure 3: Full, Light, and Mining Nodes illustrated on a Blockchain
