@@ -1,6 +1,6 @@
 **Blind Signature**
 
-A blind signature[5] is a form of digital signature in which the content of a message is disguised(blinded) before it is signed. The resulting blind signature can be publicly verified against the original, unblinded message in the manner of a regular digital signature.<br>
+A blind signature[[5]](https://github.com/clecap/sector-coop/wiki/reference/5) is a form of digital signature in which the content of a message is disguised(blinded) before it is signed. The resulting blind signature can be publicly verified against the original, unblinded message in the manner of a regular digital signature.<br>
 
 **Functions**
 
