@@ -1,4 +1,4 @@
-Self Certifying Store Documentation
+Self-certifying store documentation
 ======================
 
 Table of Contents
