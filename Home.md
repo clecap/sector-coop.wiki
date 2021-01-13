@@ -25,7 +25,7 @@ Table of Contents
     3.3  [Entity Relationship Diagram](https://github.com/clecap/sector-coop/wiki/entity-relationship-diagram)<br>
     3.4  [Sequence Diagram](https://github.com/clecap/sector-coop/wiki/sequence-diagram)<br>
     3.5  [Class Diagram](https://github.com/clecap/sector-coop/wiki/class-diagram)<br>
-    3.6  [Components and Datastructure](https://github.com/clecap/sector-coop/wiki/Components-and-data-structure)<br>
+    3.6  [Components and data structure](https://github.com/clecap/sector-coop/wiki/Components-and-data-structure)<br>
     3.7  [Restful API](https://github.com/clecap/sector-coop/wiki/restful-api)
 
 4.  **Result and Testing**<br>
