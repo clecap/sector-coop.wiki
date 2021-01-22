@@ -27,4 +27,6 @@ CRYPTOSYSTEM
 
 [[10]](https://github.com/clecap/sector-coop/wiki/reference/10). Alharby, Maher; van Moorsel, Aad (26 August 2017). "Blockchain-based Smart Contracts: A Systematic Mapping Study" [https://arxiv.org/ftp/arxiv/papers/1710/1710.06372.pdf]
 
+[[11]](https://github.com/clecap/sector-coop/wiki/reference/11). Tromp, John (2015). "Cuckoo Cycle; a memory-bound graph-theoretic proof-of-work". [https://eprint.iacr.org/2014/059.pdf]
+
 
