@@ -1,3 +1,5 @@
+**Glossary/Terminology**
+
 **Blind signature:** A way of having a party sign something without the party knowing what it exactly signed and later still being able to verify the signature. See https://cryptpad.fr/code/#/3/code/edit/b09386c4602332ab09e1d119b4c3bb9b/
 
 **BlockChain:** An Ethereum private blockchain used to verify certain events happening in our system. The blockchain saves public identity information, document hashes, and claims about identities.
