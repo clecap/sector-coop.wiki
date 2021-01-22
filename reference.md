@@ -23,6 +23,8 @@ CRYPTOSYSTEM
 
 [[8]](https://github.com/clecap/sector-coop/wiki/reference/8).[https://shecancode.io/blog/an-introduction-to-blockchain-distributed-ledgers]
 
-[[9]](https://github.com/clecap/sector-coop/wiki/reference/9). M Hyman, P Matthew  New Nevada legislation recognizes blockchain and smart contract terminologies August 2017, Nevada Lawyer [https://www.nvbar.org/wp-content/uploads/NevadaLawyer_Aug2017_Blockchain-1.pdf]
+[[9]](https://github.com/clecap/sector-coop/wiki/reference/9). M Hyman, P Matthew.  New Nevada legislation recognizes blockchain and smart contract terminologies August 2017, Nevada Lawyer [https://www.nvbar.org/wp-content/uploads/NevadaLawyer_Aug2017_Blockchain-1.pdf]
+
+[[10]](https://github.com/clecap/sector-coop/wiki/reference/10). Alharby, Maher; van Moorsel, Aad (26 August 2017). "Blockchain-based Smart Contracts: A Systematic Mapping Study" [https://arxiv.org/ftp/arxiv/papers/1710/1710.06372.pdf]
 
 
