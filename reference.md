@@ -29,4 +29,4 @@ CRYPTOSYSTEM
 
 [[11]](https://github.com/clecap/sector-coop/wiki/reference/11). Tromp, John (2015). "Cuckoo Cycle; a memory-bound graph-theoretic proof-of-work". [https://eprint.iacr.org/2014/059.pdf]
 
-
+[[12]](https://github.com/clecap/sector-coop/wiki/reference/12).[https://www.cloudflare.com/learning/ssl/how-does-public-key-encryption-work/]
