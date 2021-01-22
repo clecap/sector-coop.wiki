@@ -22,6 +22,7 @@ CRYPTOSYSTEM
    Discrete Logarithm Problem*" [https://link.springer.com/content/pdf/10.1007%2FBFb0053458.pdf]
 
 [[8]](https://github.com/clecap/sector-coop/wiki/reference/8).[https://shecancode.io/blog/an-introduction-to-blockchain-distributed-ledgers]
+
 [[9]](https://github.com/clecap/sector-coop/wiki/reference/9). M Hyman, P Matthew  New Nevada legislation recognizes blockchain and smart contract terminologies August 2017, Nevada Lawyer [https://www.nvbar.org/wp-content/uploads/NevadaLawyer_Aug2017_Blockchain-1.pdf]
 
 
