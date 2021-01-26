@@ -1,1 +1,1 @@
-Self Certifying Store 
+ Secure and Trusted Open Research Platform
