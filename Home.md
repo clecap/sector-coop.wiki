@@ -14,7 +14,7 @@ Table of Contents
     2.3 [Blind signature](https://github.com/clecap/sector-coop/wiki/Blind-Signature)<br>
     2.3.1 [Blind RSA signatures](https://github.com/clecap/sector-coop/wiki/rsa-blinding)<br>
     2.3.2 [Blind DSA signatures](https://github.com/clecap/sector-coop/wiki/dsa-blinding)<br>
-    2.4 [Public-key cryptography](https://github.com/clecap/sector-coop/wiki/public-private-key-encryption)<br>
+    2.4 [Public-key cryptography](https://github.com/clecap/sector-coop/wiki/public-key-encryption)<br>
     2.5 [Smart Contract](https://github.com/clecap/sector-coop/wiki/smart-contract)<br>
     2.6 [Proof of work](https://github.com/clecap/sector-coop/wiki/proof-of-work)
 
