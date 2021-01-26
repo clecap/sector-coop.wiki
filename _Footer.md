@@ -1,1 +1,1 @@
- Secure and Trusted Open Research Platform
+ Secure and trusted open research platform
