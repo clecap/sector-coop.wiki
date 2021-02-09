@@ -13,7 +13,7 @@ According to [[4]](https://github.com/clecap/sector-coop/wiki/reference/4), Any 
 
 A full node stores all information held on a blockchain and acts as a core server across decentralized blockchain networks. Each block in a blockchain is verified, authenticated, and stored by all the full nodes in a network. Each full node will store a copy of all blockchain transactions which means full nodes are data-heavy and thus requires more advanced computing power and energy. 
 
-![full node](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/full%20node.png) <br>
+![full node](https://github.com/clecap/sector-coop/blob/main/Graphics/full%20node.png) <br>
 Figure 1: Example of Full Nodes on a Decentralised Blockchain
 
 **Functions of a full node** <br>
@@ -23,11 +23,11 @@ b. Key decision enforcer of consensus rules: full nodes have the authority and d
 
 **2. Light nodes**<br>
 Light nodes don't hold a complete history of the blockchain instead they hold a block header that seeks to support and query the validity of the previous transaction. The block header is a detailed summary of a specific block and includes information relating to a particular previous block it is connected to. Information stored in the block header includes the timestamp of the block and a unique identifying number. 
-![light node ](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/light%20node.png) 
+![light node ](https://github.com/clecap/sector-coop/blob/main/Graphics/light%20node.png) 
 
 Figure 2: A Network of Full Nodes Linked With Light Nodes
 
 **3. Mining Nodes**<br>
 Mining nodes are nodes that create blocks to add to the blockchain. the role of the mining nodes is to complete an action such as finding a unique identifying number that satisfies the current network difficulty.
-![minig node ](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/mining%20node.png) <br>
+![minig node ](https://github.com/clecap/sector-coop/blob/main/Graphics/mining%20node.png) <br>
 Figure 3: Full, Light, and Mining Nodes illustrated on a Blockchain
