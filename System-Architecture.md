@@ -1,2 +1,2 @@
 ## Block Diagram
-![block diagram](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/block%20Diagram-new.png)
+![block diagram](https://github.com/clecap/sector-coop/blob/main/UML/block%20Diagram-new.png)
