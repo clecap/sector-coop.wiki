@@ -1,2 +1,2 @@
 
-![sequence diagram](https://github.com/clecap/sector-coop/blob/main/identity-group/sequence-diagram/Sequence_Diagram_20201217-page-001.jpg)
+![sequence diagram](https://github.com/clecap/sector-coop/blob/main/Documentation/Graphics/Sequence-Diagram/Sequence_Diagram_20201217-page-001.jpg)
