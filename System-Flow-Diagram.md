@@ -1,2 +1,2 @@
 
-![scs block](https://github.com/clecap/sector-coop/blob/main/UML/flowdiagram-new.svg)
+![scs block](https://github.com/clecap/sector-coop/blob/main/Documentation/Graphics/UML/flowdiagram-new.svg)
