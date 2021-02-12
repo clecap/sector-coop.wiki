@@ -5,7 +5,7 @@ authority, middleman, or administrator, or external enforcement mechanism. The t
 
 A smart contract [[10]](https://github.com/clecap/sector-coop/wiki/reference/10) can be thought of as a system that releases digital assets to all or some of the involved parties once arbitrary pre-defined rules have been met. For instance, Alice sends X currency units to Bob, if she receives Y currency units from Carl. A smart legal contract means code to complete or substitute legal contracts.
 
-![Smart contract system](https://github.com/clecap/sector-coop/blob/main/Graphics/smartcontract.png)
+![Smart contract system](https://github.com/clecap/sector-coop/blob/main/Documentation/Graphics/smartcontract.png)
 
 **Smart contract system**
 
