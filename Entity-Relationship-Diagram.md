@@ -2,6 +2,8 @@
 
 ### Entity relationship diagram for identity storage
 ![entity diagram](https://github.com/clecap/sector-coop/blob/main/Documentation/Graphics/UML/erd%20for%20identity%20storage.png)
+Figure 3.3: Database design for identity storage
 
 ### Entity relationship diagram for document storage
 ![entity diagram](https://github.com/clecap/sector-coop/blob/main/Documentation/Graphics/UML/erd%20for%20document%20storage.jpg)
+Figure 3.4: Database design for document storage
