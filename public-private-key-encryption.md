@@ -13,7 +13,7 @@ Imagine three states of the trunk lock :
 * B. Unlocked, in the middle.
 * C. Locked, the key turned all the way to the right.
 
-![public key ](https://github.com/clecap/sector-coop/blob/main/Graphics/public%20key%20encrypt.png)
+![public key ](https://github.com/clecap/sector-coop/blob/main/Documentation/Graphics/public%20key%20encrypt.png)
 
 Instead of one key, two keys go with this lock:
 
