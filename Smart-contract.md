@@ -7,7 +7,7 @@ A smart contract [[10]](https://github.com/clecap/sector-coop/wiki/reference/10)
 
 ![Smart contract system](https://github.com/clecap/sector-coop/blob/main/Documentation/Graphics/smartcontract.png)
 
-**Smart contract system**
+Figure 2.5: Smart contract system
 
 A smart contract has an account balance, private storage, and executable code. The contract’s state comprises the storage and the balance of the contract. The state is stored on the blockchain and is updated each time the contract is invoked.
 Once the contract is deployed into the blockchain, the contract code cannot be changed. To run a contract, users can simply send a
