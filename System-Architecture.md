@@ -1,2 +1,2 @@
 ## Block Diagram
-![block diagram](https://github.com/clecap/sector-coop/blob/main/UML/block%20Diagram-new.png)
+![block diagram](https://github.com/clecap/sector-coop/blob/main/Documentation/Graphics/UML/cmp_System-Architecture.svg)
