@@ -27,12 +27,9 @@ Table of Contents
     3.6  [Components and data structure](https://github.com/clecap/sector-coop/wiki/Components-and-data-structure)<br>
     3.7  [Restful API](https://github.com/clecap/sector-coop/wiki/restful-api)
 
-4.  **Result and Testing**<br>
-    4.1  [Login](https://github.com/clecap/sector-coop/wiki/login)<br>
-    4.2  [Document upload](https://github.com/clecap/sector-coop/wiki/document-upload)<br>
-    4.3  [Document review](https://github.com/clecap/sector-coop/wiki/document-review)<br>
-    4.4  [Document search](https://github.com/clecap/sector-coop/wiki/document-search)<br>
-    4.5  [Cross Browser Compatibility](https://github.com/clecap/sector-coop/wiki/browser-compactibility)
+4.  **Achievements**<br>
+    4.1  [Personal achievements](https://github.com/clecap/sector-coop/wiki/Personal-achievements)<br>
+    4.2  [Group achievements](https://github.com/clecap/sector-coop/wiki/Group-achievements)<br>
 
 5.  [Conclusion](https://github.com/clecap/sector-coop/wiki/Conclusion)<br>
 6.  [Code Documentation](https://github.com/clecap/sector-coop/wiki/basic-code)<br>
