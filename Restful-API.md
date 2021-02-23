@@ -1,19 +1,50 @@
-API Reference
--------------
-### Authentication
+### API UserClient calling IdentityStorage
+
+1. `create-SecTOR-account(username, SHA256(password), encr(AES256Key, key: password), datablob);` => returns `{"success": boolean, "errors":[]}`
+
+2. `login-SecTOR-account(username, SHA256(password));` => returns `{"success": boolean, "errors":[], sessionKey:""}`
+
+3. `read-data(sessionKey);` => returns `{datablob:"..", "success": boolean, "errors":[]}`
+
+4. `read-enc-AES256Key(sessionKey)` => returns `{encrAEX256Key:"..", "success": boolean, "errors":[]}`
+
+5. `read-all-data(sessionKey);` => returns `{datablob:"...", encrAESK256key:"..." "success": boolean, "errors":[]}`
+
+6. `update-data(sessionKey, datablob);` => returns `{"success": boolean, "errors":[]}`
+
+7. `update-AES256Key(sessionKey, encr(AES256Key, password))` => returns `{"success": boolean, "errors":[]}`
+
+8. `update-password(sessionKey, SHA256(old-password), SHA256(new-password), datablob);` => returns `{"success": boolean, "errors": []}`
+
+9. `delete-SecTOR-account(sessionKey, SHA256(password));` => returns `{"success": boolean, "errors":[]}`
+
+10. `logout-SecTOR-account(sessionKey);` => returns `{"success": boolean, "errors":[]}`
+
+### API UserClient calling Document Storage
+
+1. `upload-document(document, metadata, transaction-hash);` => returns `{"success": boolean, "errors":[], document-hash}`
+
+2. `query-document-status(SHA256(document));` => returns `{"status": "STATUS_CODE", "success": boolean, "errors":[]}`
+    STATUS_CODE | Description
+    ---| ---
+    RJCT | Document has been rejected since hash does not exist on blockchain
+    VRFD  | Document hash has been verified to exist on the blockchain
+    TRSC   | Document Acceptance transaction has been sent to Blockchain
+    SUCC    |Document Acceptance transaction has been confirmed by the Blockchain
+    DOCN  |Document not found (Documen't)
     
-Through authentication, the user proves his identity. Password is used.
+    (Temporary Status codes)
+3. `query-document-metadata(SHA256(document));` => `{"success:" boolean, "errors": [], metadata:json}`
 
-|Method|Path|Description|Sample Request|Sample Response|
-|--- |--- |--- |--- |--- |
-|POST|/auth/register|create a new sector account.|{"username":"someone","password":"SHA256(password)","encr":"encr(AES256Key)","datablob":""}|{"success": boolean,"errors":[]}|
-|POST|/auth/authenticate|login a user to sector account.|{"username":"somebody","SHA256(password)":"anyone"}|{"success": boolean, "errors":[],"sessionKey":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.<br>eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.<br>SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c"}|
+Metadata should contain number of linked reviews, comments and their hashes so one can look for new reviews for ones document.
 
-### Storage Requests
+Search functions go here!
 
-|Method|Path|Description|Sample Request|Sample Response|
-|--- |--- |--- |--- |--- |
-|POST|/requests/storage-request|Author/User sends a request to the system|{"publication_title":"julius caesar","description":"It is hard to imagine a world without Shakespeare...."}|{"type":"storage_request","success":true}|
-|POST|/requests/approve|Admin user approves the request sent my a publisher to the system|{"id":1,"status":true}|{"type":"approve","success":true}|
-|GET|/requests/get-requests|Admin views lists of all pending requests to the system|{"publication_title":"julius caesar","description":"It is hard to imagine a world without Shakespeare...."}...|{"type":"get_requests","success":true}|
+### API UserClient calling Blockchain
+ ~ later
 
+### API DocumentStorage calling Blockchain
+
+This should use a js library to either call a smart contract or propose/check transactions.
+1. `check-for-document-transaction(transactionHash);`
+2. `create-acceptance-transaction(...);` 
